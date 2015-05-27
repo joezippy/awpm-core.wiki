@@ -13,6 +13,11 @@ We are here to increase crypto currency security by adding a Private Key physica
 ## Why?
 Storing your private key on a networked device that crosses networks everywhere you travel, is "orders of magnitude" less secure than scanning a paper/coin kept in your pocket and then trashing the protected memory space each time authentication is completed... 
 
+##How?
+
+<img src="https://docs.google.com/drawings/d/1HFUVUrQhCfqf318UrQRc0KSN8Bwz7-_QCQk3iOGl-6s/pub?w=1222&amp;h=790">
+<img src="https://docs.google.com/drawings/d/195hCkvZyJE8aPbscDDif589z1IJoXbVZ_is-nNy3Hrk/pub?w=1215&amp;h=831">
+
 ## But this isn't "cold storage" is it?
 Because language and meaning does change in the tech world quite fast... "Names of many computer terms, especially computer applications, often relate to the function they perform, e.g., a compiler is an application that compiles (programming language source code into the computer's machine language). However there are other terms with less obvious origins, which are of etymological interest." ref: wiki
 
@@ -40,11 +45,6 @@ File creation mode: the default mode, where the created file can only be accesse
 ref = http://developer.android.com/reference/android/content/Context.html#MODE_PRIVATE
 
 The hardware wallet makes things overly complicated (thinking of grandma) and not any more secure in our option... Cool yes, practical no.
-
-##How?
-
-<img src="https://docs.google.com/drawings/d/1HFUVUrQhCfqf318UrQRc0KSN8Bwz7-_QCQk3iOGl-6s/pub?w=1222&amp;h=790">
-<img src="https://docs.google.com/drawings/d/195hCkvZyJE8aPbscDDif589z1IJoXbVZ_is-nNy3Hrk/pub?w=1215&amp;h=831">
 
 ## Why call it Anti-Wallet?
 

@@ -43,8 +43,8 @@ The hardware wallet makes things overly complicated (thinking of grandma) and no
 
 ##How?
 
-* [https://docs.google.com/drawings/d/1HFUVUrQhCfqf318UrQRc0KSN8Bwz7-_QCQk3iOGl-6s/edit?usp=sharing](Latest drawing of the AWPM flow with coin reload... )
-* ![Anti-Wallet Payment Method (AWPM) 50k](https://docs.google.com/drawings/d/195hCkvZyJE8aPbscDDif589z1IJoXbVZ_is-nNy3Hrk/edit?usp=sharing)
+<img src="https://docs.google.com/drawings/d/1HFUVUrQhCfqf318UrQRc0KSN8Bwz7-_QCQk3iOGl-6s/pub?w=1222&amp;h=790">
+<img src="https://docs.google.com/drawings/d/195hCkvZyJE8aPbscDDif589z1IJoXbVZ_is-nNy3Hrk/pub?w=1215&amp;h=831">
 
 ## Why call it Anti-Wallet?
 

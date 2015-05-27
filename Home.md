@@ -10,6 +10,8 @@ We are here to increase crypto currency security by adding a Private Key physica
 1. no device persistence
 1. no cloud storage
 
+Anti-Wallet Payment Method (AWPM) -- Core is the transaction piece that interacts with device UIs.
+
 ## Why?
 Storing your private key on a networked device that crosses networks everywhere you travel, is "orders of magnitude" less secure than scanning a paper/coin kept in your pocket and then trashing the protected memory space each time authentication is completed... 
 

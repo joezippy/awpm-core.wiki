@@ -53,3 +53,19 @@ Anti-Pattern -> Anti-Wallet
 An anti-pattern (or antipattern) is a common response to a recurring problem that is usually ineffective and risks being highly counterproductive.[1][2] The term, coined in 1995 by Andrew Koenig,[3] was inspired by a book, Design Patterns, in which the authors highlighted a number of design patterns in software development that they considered to be highly reliable and effective.
 
 The term was popularized three years later by the book AntiPatterns, which extended its use beyond the field of software design and into general social interaction and may be **_used informally to refer to any commonly reinvented but bad solution to a problem_**. Examples include analysis paralysis, cargo cult programming, death march, groupthink and vendor lock-in.
+
+## Can I help?
+
+Yes, yes and yes!  This implementation will first be tested and written (intellij project - java) to the Dash currency and associated blockchain... We need developers, testers, writers and PR folks... Please help if you can...  You can also make donations to this cause at these addresses:
+* Dash: Xda6bKTfth9JjnvB667G462F5JRSJhcB5y
+* Bitcoin: 1QBL3rA5bRp6Dp3oaMvbEDTrj5nQnEJABA
+
+Thanks and remember this is a community effort!
+
+## Can I port this to my crypto currency?
+
+Absolutely... Everything we do and you see here will is licensed under the 2.0 version of the Apache License:
+* http://www.apache.org/licenses/LICENSE-2.0 ( TXT or HTML )
+
+## Where was this project born?
+* https://dashtalk.org/threads/cold-storage-spending.4942/
